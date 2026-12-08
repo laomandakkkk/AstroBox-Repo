@@ -1,4 +1,4 @@
- �"�W�lB�(�~$;�(���C4nvC��������
+ ��vd��?�2JM�{%��	3:��	?���kOy�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -684,12 +684,24 @@ SixOneTeam*$astrobox-resource-com-liuyuze61-otto2d5bf0e0:media/logo.pngBmedia
 force_paidp�
 com.local.codexbandCodex Band Connector	quick_app"DecafDoppio*Codex-Band-Connector2eaf627f:media/icon.pngBmedia/二比三头图.jpgJCodexJAIJ开发工具J效率工具J授权RxiaomiZxmb11Zxmb11nfcZxmb10Zxmb10nfcp�
 979882667405药瓶PILL BOTTLE	watchface"	DevonStee*astrobox-resource-97988266740524f89899:media/01-图标-1比1.pngBmedia/02-封面-3比2.pngJBRINJbrinJBrinJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11J表盘J小米表盘J药片J药瓶J拟物J	琥珀色J橙色J刻字J心率J	多主题J	可编辑JAODRxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
-force_paidp�
-979868337215SIGNAL LAMPS	watchface"	DevonStee*astrobox-resource-979868337215269d8f30:media/01-图标-1比1.pngBmedia/02-封面-3比2.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J	红绿灯J	信号灯J	交通灯JLEDJ点阵J秒数J电量J黑色JAODRxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcp�
-979871664646EVA UNIT-01	watchface"	DevonStee*astrobox-resource-979871664646262f7df3:media/01-图标-1比1.pngBmedia/02-封面-3比2.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好JEVAJ新世纪福音战士J	初号机J紫色J	荧光绿J	大数字J电量J心率J步数JAODRxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcp�
+force_paidp�
+979868337215SIGNAL LAMPS	watchface"	DevonStee*astrobox-resource-9798683372152099adf0:media/01-图标-1比1.pngBmedia/02-封面-3比2.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J	红绿灯J	信号灯J	交通灯JLEDJ点阵J秒数J电量J黑色JAODRxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcj�
+enSIGNAL LAMPS�SIGNAL LAMPS — three-light signal head, LED dot matrix
+Red light is the hour, yellow light is the minute, green light is the second; on wake you first get a glance at the battery. Free to take.
+Currently supports Xiaomi Smart Band 10 / 11
+To see the animations and AOD, head over to Xiaohongshu (RedNote) @叫我Brin就好p�
+979871664646EVA UNIT-01	watchface"	DevonStee*astrobox-resource-97987166464628ce4d8d:media/01-图标-1比1.pngBmedia/02-封面-3比2.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好JEVAJ新世纪福音战士J	初号机J紫色J	荧光绿J	大数字J电量J心率J步数JAODRxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcj�
+enEVA UNIT-01�EVA UNIT-01 — Unit-01, purple and green colors
+Unit-01's purple and green colors; the sync-ratio cell is actually battery, with heart rate and steps along for the ride. Free to take.
+Currently supports Xiaomi Smart Band 10 / 11
+To see the animations, AOD and how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好p�
 979804072876地平仪 ATTITUDE HORIZON	watchface"	DevonStee*astrobox-resource-97980407287622d2ee6e:media/01-图标-1比1.pngB!media/02-封面-3比2-双机.webpJBRINJbrinJBrinJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11J表盘J小米表盘J航空J	地平仪J蓝色J棕色J液晶数字J姿态响应J重力感应JAODRxiaomiZxmb10pZxmb9pZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
-force_paidp�
-979877160986MATERIAL YOU	watchface"	DevonStee*astrobox-resource-979877160986257b312b:media/01-图标-1比1.pngBmedia/02-封面-3比2.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好JMaterial DesignJ蓝色J	小组件J卡片J	大数字J步数J秒钟JAODRxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcp�
+force_paidp�
+979877160986MATERIAL YOU	watchface"	DevonStee*astrobox-resource-979877160986219a8981:media/01-图标-1比1.pngBmedia/02-封面-3比2.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好JMaterial DesignJ蓝色J	小组件J卡片J	大数字J步数J秒钟JAODRxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcj�
+enMATERIAL YOU�MATERIAL YOU — blue widgets, rounded cards
+Blue widgets hold hours, minutes, seconds, steps and battery, with large type for the time. Free to take.
+Currently supports Xiaomi Smart Band 10 / 11; Pro support coming later
+To see the animations, AOD and how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好p�
 979813760004MD GIANT HOUR	watchface"	DevonStee*astrobox-resource-979813760004259dbe92:media/01-图标-1比1.pngBmedia/02-封面-3比2.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好JMaterial DesignJ巨型数字J靛蓝J电量变色J步数J心率JAODRxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcp�
 979877970294行李转盘 BAGGAGE CAROUSEL	watchface"	DevonStee*astrobox-resource-97987797029428834c10:media/01-图标-1比1.pngB!media/02-封面-3比2-双机.webpJBRINJbrinJBrinJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11J表盘J小米表盘J机场J行李转盘J蓝色J红色J	传送带J动态J数据JAODRxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb10pZxmb9pb
 force_paidp�
@@ -737,8 +749,26 @@ xmws4xringZxmws5Zxmws541p�
 moe.orpu.neomusicNeoMusic	quick_app"	OrPudding*NeoMusic-AstroBox-Resource2f0b9517:media/icon.webpBmedia/cover.webpJ音乐J实用工具RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmws3Zxmws4Zxmws441Z
 xmws4xringZxmws5b
-force_paidp�
-979808919148BUBBLE LINE	watchface"	DevonStee*astrobox-resource-979808919148287836e6:media/01-图标-1比1.pngB!media/02-封面-3比2-三机.webpJBRINJbrinJBrinJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11J表盘J小米表盘J免费J泡泡J圆点J橙色J黑色J秒数J亮屏动画JAODJ简约设计RxiaomiZxmb9pZxmb10pZxmrw6Zxmb10Zxmb10nfcZxmb11Zxmb11nfcp�
+force_paidp�
+979808919148BUBBLE LINE	watchface"	DevonStee*astrobox-resource-97980891914824a937e8:media/01-图标-1比1.pngB!media/02-封面-3比2-三机.webpJBRINJbrinJBrinJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11J表盘J小米表盘J免费J泡泡J圆点J橙色J黑色J秒数J亮屏动画JAODJ简约设计RxiaomiZxmb9pZxmb10pZxmrw6Zxmb10Zxmb10nfcZxmb11Zxmb11nfcj�
+enBUBBLE LINE�BUBBLE LINE — colorful bubbles strung on a single line, orange, yellow and blue
+
+Hours, minutes and AM/PM each take a bubble, and the seconds are the small blue bubble at the side. Simple; free to take.
+It's a remake of the pubbel watch face
+
+Currently supports Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6
+Update: made Smart Band 9 Pro / 10 Pro versions, and also added a REDMI Watch 6 version
+
+Due to AstroBox platform limits, Live Photos can't be uploaded. To see the screen-on and AOD animations, and detailed instructions on how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好j�
+jaBUBBLE LINE�BUBBLE LINE — 1本の線でつながったカラフルな泡、オレンジ・黄・青
+
+時・分・午前午後がそれぞれ1つの泡に入り、秒は横の小さな青い泡です。シンプルな文字盤なので、ご自由にどうぞ。
+pubbel文字盤の復刻版です。
+
+現在、Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6に対応しています。
+更新：Smart Band 9 Pro / 10 Pro版を作り、REDMI Watch 6版も追加しました。
+
+AstroBoxの仕様上、Live Photoをアップロードできません。画面点灯時と常時表示(AOD)のアニメーション、詳しい使い方の説明は、小紅書（RedNote）@叫我Brin就好 をご覧ください。p�
 979821804699
 LIME STACK	watchface"	DevonStee*astrobox-resource-97982180469921db6513:media/01-图标-1比1.pngB!media/02-封面-3比2-三机.webpJBRINJbrinJBrinJ叫我Brin就好J小米手环J小米手环9J小米手环10J小米手环11J表盘J小米表盘J免费JLIMEJLEDJ	荧光绿J像素RxiaomiZxmrw6Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9j�
 en
@@ -765,8 +795,18 @@ Due to AstroBox platform limits, Live Photos can't be uploaded. To see the scree
 時・分・秒を2進数で読むコンセプト文字盤です。遊び心がメインなので、ご自由にどうぞ。
 現在、Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6に対応しています。
 更新：Smart Band 9 Pro / 10 Pro版を作り、REDMI Watch 6版も追加しました。
-AstroBoxの仕様上、Live Photoをアップロードできません。画面点灯時と常時表示(AOD)のアニメーション、詳しい使い方の説明は、小紅書（RedNote）@叫我Brin就好 をご覧ください。p�
-979823142788MD SQUIGGLE	watchface"	DevonStee*astrobox-resource-9798231427882ebba646:media/01-图标-1比1.pngB!media/02-封面-3比2-三机.webpJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好JMaterial DesignJ紫色J粉色J波浪J一天进度J	大数字JAODRxiaomiZxmb9pZxmb10pZxmrw6Zxmb10Zxmb10nfcZxmb11Zxmb11nfcp�
+AstroBoxの仕様上、Live Photoをアップロードできません。画面点灯時と常時表示(AOD)のアニメーション、詳しい使い方の説明は、小紅書（RedNote）@叫我Brin就好 をご覧ください。p�	
+979823142788MD SQUIGGLE	watchface"	DevonStee*astrobox-resource-9798231427882c038b7a:media/01-图标-1比1.pngB!media/02-封面-3比2-三机.webpJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好JMaterial DesignJ紫色J粉色J波浪J一天进度J	大数字JAODRxiaomiZxmb9pZxmb10pZxmrw6Zxmb10Zxmb10nfcZxmb11Zxmb11nfcj�
+enMD SQUIGGLE�MD SQUIGGLE — a day's wave, purple and pink
+Hours on top, minutes below; a curvy wave slowly travels through the day. Free to take.
+Currently supports Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6
+Update: made Smart Band 9 Pro / 10 Pro versions, and also added a REDMI Watch 6 version
+To see the animations, AOD and how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好j�
+jaMD SQUIGGLE�MD SQUIGGLE — 一日の波、パープルとピンク
+上に時、下に分。くねくねした波がゆっくりと一日を進みます。ご自由にどうぞ。
+現在、Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6に対応しています。
+更新：Smart Band 9 Pro / 10 Pro版を作り、REDMI Watch 6版も追加しました。
+動きや常時表示(AOD)、使い方は小紅書（RedNote）@叫我Brin就好 をご覧ください。p�
 979886351483	TILE RISE	watchface"	DevonStee*astrobox-resource-97988635148322c1bdee:media/01-图标-1比1.pngB!media/02-封面-3比2-三机.webpJBRINJbrinJBrinJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11J表盘J小米表盘J	包豪斯J砖块J莫奈J日出印象J橙色J蓝色J3DJ亮屏动画JAODJ	大数字RxiaomiZxmb9pZxmb10pZxmrw6Zxmb10Zxmb10nfcZxmb11Zxmb11nfcj�
 en	TILE RISE�TILE RISE — Bauhaus tiles, sunrise
 
@@ -844,8 +884,19 @@ force_paidp�
 xmrw5xringZxmrw6Zxmb10pZxmb9pb
 force_paidp�
 979877290111图文模块Pro	watchface"Qiqi29*astrobox-resource-97987729011128a9ba8e:media/图标 300w.pngBmedia/封面图 900x600.pngJ简洁J	自定义JWatchJ模块J高级JAppleRxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
-force_paidp�
-979849910571SPLIT SCRIPT	watchface"	DevonStee*astrobox-resource-97984991057122fb940e:media/01-icon.pngBmedia/02-cover-v2.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J数字J中文数字J彩色J排版JAODJ小米手环表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcp�
+force_paidp�
+979849910571SPLIT SCRIPT	watchface"	DevonStee*astrobox-resource-97984991057125967b72:media/01-icon.pngBmedia/02-cover-v2.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J数字J中文数字J彩色J排版JAODJ小米手环表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcj�
+enSPLIT SCRIPT�SPLIT SCRIPT — split digits, two-color text
+
+Letting time get "cut open" hhh, a rather strange experiment
+
+Digits (half shown) and Chinese numerals read together in a staggered layout, with crisp color boundaries, a bit of a poster feel
+
+Reference: inspired by a bbb poster
+
+
+Currently supports Xiaomi Smart Band 10 / 11 (incl. NFC)
+Follow me on Xiaohongshu (RedNote) @叫我Brin就好.p�
 canopus_loopLoop课程表canopus"zaona*loop-astrobox-release25ad83ae:media/icon.pngBmedia/cover.pngJ	课程表JCanopusJ原生RxiaomiZxmb10pZxmb11Zxmb11nfcb
 force_paidp�
 979892451143时空锚点	watchface"Cannyworks29*
@@ -897,8 +948,19 @@ xmrw5xringZxmb10nfcZxmb11Zxmb11nfcb
 force_paidp�
  io.github.micasiliconneko.hikoto一言	quick_app"MicaSiliconNeko*YiYan_miband2c723878:media/icon-E2-mid.pngBmedia/一言-封面.pngJ文本J	快应用J一言RxiaomiZxmb10pZxmb9pp�
 979872913021小米手环字体包库	watchface"
-shantuskat*astrobox-resource-9798729130212bb4c7ca:media/画板 3.pngBmedia/画板 1.pngJ字库J字体J	个性化J主题RxiaomiZxmb10pp�
-979825087236指示牌 AISLE SIGN	watchface"	DevonStee*astrobox-resource-979825087236294abff3:media/01-图标-1比1.pngB media/02-封面-3比2-概念.pngJBRINJbrinJBrinJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11J表盘J小米表盘JPublixJ超市J通道指示牌J吊牌J绿色J	天花板J数据表盘J	大数字J亮屏动画JAODRxiaomiZxmrw6Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcp�
+shantuskat*astrobox-resource-9798729130212bb4c7ca:media/画板 3.pngBmedia/画板 1.pngJ字库J字体J	个性化J主题RxiaomiZxmb10pp�
+979825087236指示牌 AISLE SIGN	watchface"	DevonStee*astrobox-resource-9798250872362eb683c0:media/01-图标-1比1.pngB media/02-封面-3比2-概念.pngJBRINJbrinJBrinJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11J表盘J小米表盘JPublixJ超市J通道指示牌J吊牌J绿色J	天花板J数据表盘J	大数字J亮屏动画JAODRxiaomiZxmrw6Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcj�
+en
+AISLE SIGN�AISLE SIGN — Publix supermarket aisle sign, green
+The aisle sign you see overhead when shopping at the supermarket: the hour is the aisle number, and the bottom row changes products with the time.
+Currently supports Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6
+Update: made Smart Band 9 Pro / 10 Pro versions, and also added a REDMI Watch 6 version
+Due to AstroBox platform limits, Live Photos can't be uploaded. To see the screen-on and AOD animations, and detailed instructions on how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好j�
+ja案内表示 AISLE SIGN�AISLE SIGN — Publixスーパーの通路案内板、グリーン
+スーパーで買い物中に見上げるあの通路案内板です。今が何時なら何番通路、いちばん下の段は時刻に合わせて商品が入れ替わります。
+現在、Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6に対応しています。
+更新：Smart Band 9 Pro / 10 Pro版を作り、REDMI Watch 6版も追加しました。
+AstroBoxの仕様上、Live Photoをアップロードできません。画面点灯時と常時表示(AOD)のアニメーション、詳しい使い方の説明は、小紅書（RedNote）@叫我Brin就好 をご覧ください。p�
 979861199706ANT GUTTERS	watchface"	DevonStee*astrobox-resource-97986119970620688897:media/01-图标-1比1.pngB!media/02-封面-3比2-三机.webpJBRINJ叫我Brin就好J小米手环J小米手环10J小米手环11J表盘J小米表盘J免费J蓝色J
 Ant DesignJ栅格J	大数字JAODRxiaomiZxmrw6Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcj�
 enANT GUTTERS�ANT GUTTERS — blue grid-gutter face, Ant Design
@@ -1112,12 +1174,46 @@ Update: added a REDMI Watch 6 versionj�
 小紅書（RedNote）で @叫我Brin就好 をフォローしてもらえると嬉しいです。リソースは主に AstroBox で更新していきます
 今後、有料文字盤のリソースは AstroBox に組み込まれた Afdian を通じて更新していきます
 現在 Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6 に対応しています
-更新：REDMI Watch 6 版を追加しましたp�
-979869522151红色行星 RED PLANET	watchface"	DevonStee*astrobox-resource-9798695221512cff8ce0:media/01-图标-1比1.pngB media/02-封面-3比2-概念.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J行星J太空J宇宙J红色J卫星J步数J心率J电量J亮屏动画JAODRxiaomiZxmrw6Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pp�
+更新：REDMI Watch 6 版を追加しましたp�
+
+979869522151红色行星 RED PLANET	watchface"	DevonStee*astrobox-resource-979869522151201c6364:media/01-图标-1比1.pngB media/02-封面-3比2-概念.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J行星J太空J宇宙J红色J卫星J步数J心率J电量J亮屏动画JAODRxiaomiZxmrw6Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pj�
+en
+RED PLANET�RED PLANET — red planet, three moons
+The time is written on a big red planet, and three moons carry steps, heart rate and battery. Free to take.
+Currently supports Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6
+Update: made Smart Band 9 Pro / 10 Pro versions, and also added a REDMI Watch 6 version
+To see the animations and AOD, head over to Xiaohongshu (RedNote) @叫我Brin就好j�
+ja赤い惑星 RED PLANET�RED PLANET — 赤い惑星、3つの衛星
+時刻は大きな赤い惑星に書かれ、3つの衛星が歩数・心拍数・バッテリー残量を運んでいます。ご自由にどうぞ。
+現在、Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6に対応しています。
+更新：Smart Band 9 Pro / 10 Pro版を作り、REDMI Watch 6版も追加しました。
+動きや常時表示(AOD)は小紅書（RedNote）@叫我Brin就好 をご覧ください。p�
 979857819130	MD LIQUID	watchface"	DevonStee*astrobox-resource-97985781913027942b92:media/01-图标-1比1.pngB!media/02-封面-3比2-三机.webpJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好JMaterial DesignJ蓝色J粉色J黄色J水位J电量J转腕JAODRxiaomiZxmrw6Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pb
-force_paidp�
-979870440702	MD VOLUME	watchface"	DevonStee*astrobox-resource-9798704407022d538db7:media/01-图标-1比1.pngB!media/02-封面-3比2-三机.webpJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好JMaterial DesignJ	音量条J滑杆J粉色J蓝色J可编辑快捷键JAODRxiaomiZxmrw6Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcp�
-979896110313MATERIAL SHAPES	watchface"	DevonStee*astrobox-resource-97989611031322178352:media/01-图标-1比1.pngB!media/02-封面-3比2-三机.webpJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好JMaterial DesignJ贴纸J蓝色J粉色J	大数字J步数J可编辑快捷键JAODRxiaomiZxmrw6Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcp�
+force_paidp�
+
+979870440702	MD VOLUME	watchface"	DevonStee*astrobox-resource-979870440702283ea813:media/01-图标-1比1.pngB!media/02-封面-3比2-三机.webpJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好JMaterial DesignJ	音量条J滑杆J粉色J蓝色J可编辑快捷键JAODRxiaomiZxmrw6Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcj�
+en	MD VOLUME�MD VOLUME — telling time with volume bars, pink and blue
+Two sliders show hours and minutes, with date and battery; tap a slider to open an app of your choice. Free to take.
+Currently supports Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6
+Update: made Smart Band 9 Pro / 10 Pro versions, and also added a REDMI Watch 6 version
+To see the animations, AOD and how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好j�
+ja	MD VOLUME�MD VOLUME — 音量バーで時刻を読む、ピンクとブルー
+2本のスライダーで時・分を読み、日付とバッテリー残量付きです。スライダーをタップすると、自分で選んだアプリを開けます。ご自由にどうぞ。
+現在、Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6に対応しています。
+更新：Smart Band 9 Pro / 10 Pro版を作り、REDMI Watch 6版も追加しました。
+動きや常時表示(AOD)、使い方は小紅書（RedNote）@叫我Brin就好 をご覧ください。p�
+
+979896110313MATERIAL SHAPES	watchface"	DevonStee*astrobox-resource-97989611031326a458bd:media/01-图标-1比1.pngB!media/02-封面-3比2-三机.webpJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好JMaterial DesignJ贴纸J蓝色J粉色J	大数字J步数J可编辑快捷键JAODRxiaomiZxmrw6Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcj�
+enMATERIAL SHAPES�MATERIAL SHAPES — bitten stickers, blue, pink, yellow and green
+Hours and minutes, steps and battery all go into stickers, and the top-right corner can be set to a shortcut app. Free to take.
+Currently supports Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6
+Update: made Smart Band 9 Pro / 10 Pro versions, and also added a REDMI Watch 6 version
+To see the animations, AOD and how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好j�
+jaMATERIAL SHAPES�MATERIAL SHAPES — かじられたステッカー、青・ピンク・黄・緑
+時・分、歩数、バッテリーをすべてステッカーに収め、右上はショートカットアプリに変更できます。ご自由にどうぞ。
+現在、Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6に対応しています。
+更新：Smart Band 9 Pro / 10 Pro版を作り、REDMI Watch 6版も追加しました。
+動きや常時表示(AOD)、使い方は小紅書（RedNote）@叫我Brin就好 をご覧ください。p�
 
 979842166669MD EDGE ROLL	watchface"	DevonStee*astrobox-resource-9798421666692c352145:media/01-图标-1比1.pngB!media/02-封面-3比2-三机.webpJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好JMaterial DesignJ滚动J边框J粉色J紫色J青色J	大数字JAODRxiaomiZxmrw6Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcj�
 enMD EDGE ROLL�MD EDGE ROLL — rolling along the edge, pink, purple and cyan
@@ -1648,11 +1744,6 @@ xmrw5xringZxmrw6Zxmb10pZxmb9pZxmws3Z
 xmws4xringZxmws4Zxmws441Zxmws541Zxmws5b
 force_paidp�
 979821471859超级橘喵播放器	watchface"wyq94nb-code*super-orange-cat-player-release29af8cb0:'media/nikugirl_mint_player_icon_100.pngBmedia/切图 3 (3).pngJ音乐J视频J	播放器J播放J短剧J休闲JMP4JMP3J橘喵J超级橘喵播放器J喵喵RxiaomiZxmb10pZxmb11Zxmb11nfcb
-force_paidp�
-com.aerostudio.exit8
-8号出口	quick_app"infatuation326*-astrobox-resource-com-application-watch-exit82daf27fc:media/icon_1x1 (1).webpBmedia/cover_3x2_compressed.webpJ
-8号出口J伪3DJ心理悬疑J探索解谜RxiaomiZxmb10pZxmb9pZxmrw5Z
-xmrw5xringZxmrw6b
 force_paidp�
 979873086943翻点 fandian	watchface"
 Hobjl-lian*astrobox-resource-97987308694322d810ab:media/icon-256.pngBmedia/cover-1200x800.pngJHobjlJ表盘J免费RxiaomiZxmrw5Z
@@ -1687,10 +1778,10 @@ xmws4xringZxmws441Zxmws4p�
 light-land*velaai28f8dcf6:media/139116.pngBmedia/139357.pngJaiJ工具J聊天JdeepseekRxiaomiZxmb9pZxmrw5Z
 xmrw5xringZxmrw6Zxmb10pp�
 com.hazenotea.bandlink.watch环讯	quick_app"	HazeNoTea*HNT_BandLink_vela29ca8e87:media/方logo.pngBmedia/宣传图.pngJ通信J工具J蓝牙通信J文字通信RxiaomiZxmb11Zxmb11nfcZxmb10pp�
-com.keal.wristpingpong腕上乒乓球	quick_app"Weal445*pingpong206019fb:media/13923.jpgBmedia/13953.jpgJ	乒乓球J腕上小游戏J运动J球类RxiaomiZ
+com.keal.wristpingpong腕上乒乓球	quick_app"Weal445*pingpong202eed81:media/13923.jpgBmedia/13953.jpgJ	乒乓球J腕上小游戏J运动J球类RxiaomiZ
 xmrw5xringZxmrw6Zxmb10pZxmb9pZxmrw5Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9b
 force_paidp�
-com.keal.wristfishing腕上钓鱼	quick_app"Weal445*'astrobox-resource-com-keal-wristfishing27243cd2:media/14018.pngBmedia/14027.pngJ钓鱼J像素游戏J	钓鱼佬J娱乐休闲RxiaomiZxmrw5Z
+com.keal.wristfishing腕上钓鱼	quick_app"Weal445*'astrobox-resource-com-keal-wristfishing2aab90f3:media/14018.pngBmedia/14027.pngJ钓鱼J像素游戏J	钓鱼佬J娱乐休闲RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10pZxmb9pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9b
 force_paidp�
 com.andred.onlydoor只有一道门	quick_app"andred-1*%astrobox-resource-com-andred-onlydoor27310a72:media/1000041422.pngBmedia/1000041417.webpJ只有一道门J	一道门J只有RxiaomiZxmrw5Z
@@ -1723,11 +1814,7 @@ xmrw5xringZxmrw6Zxmb9pZxmb10pp�
 Funydesign*prism-band11-watchface2c197059:media/icon-192x192.pngBmedia/cover-1200x800.pngJ数字J简约J	多配色JAODRxiaomiZxmb11b
 force_paidp�
 979851862141
-TXCN FRAME	watchface"txcn727-coder*astrobox-resource-97985186214122c51309:media/1000007662.pngBmedia/1000007667.pngJ	黑灰风J表盘J工业设计RxiaomiZxmb9pp�
-com.nailong.wallet	票灵阁	quick_app"Alittlejelly*
-piaolingge2b88d801:media/画板 6.pngBmedia/画板 1.pngJ票券J收据J票务J卡包J卡券RxiaomiZxmrw5Z
-xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
-force_paidp�
+TXCN FRAME	watchface"txcn727-coder*astrobox-resource-97985186214122c51309:media/1000007662.pngBmedia/1000007667.pngJ	黑灰风J表盘J工业设计RxiaomiZxmb9pp�
 979812020301风的地形	watchface"
 jianding24*astrobox-resource-9798120203012182015d:media/icon.pngBmedia/astrobox-cover.jpgJ表盘J自然J插画J	多主题J息屏RxiaomiZxmb9pZxmb10pZxmb9Zxmrw5Z
 xmrw5xringZxmrw6Zxmws3Zxmws4Z
@@ -1750,18 +1837,14 @@ xmrw5xringZxmrw6Zxmb10pZxmb9pZxmws3Zxmws4Z
 xmws4xringZxmws441Zxmws5Zxmws541Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9b
 force_paidp�
 "com.application.watch.offlinegames离线小游戏	quick_app"txcn727-coder*4astrobox-resource-com-application-watch-offlinegames2f83275a:media/1000005930.pngBmedia/1000007654.pngJ游戏J	快应用J离线RxiaomiZxmb9pZxmb10pb
-force_paidp�
-canopus_managerCanopus 模块管理器	watchface"Searchstars* Canopus-Manager-AstroBox-Release2eeee388:icon.pngB	cover.pngJCanopusJ	管理器JManagerRxiaomiZxmb10pZxmb11Zxmb11nfcj�
-enCanopus Module Manager�The on-device module manager and injector for Canopus.<br/><span style="color: #ff6b6b; font-size: 26px; font-weight: 700">Read the [installation guide](https://abox.run/docs/usage/canopus/install) before installing to check whether your device and firmware version are supported. Updating your firmware can make all Canopus features unavailable until the manager is updated. After each device restart, switch to this watch face and tap Run to activate Canopus again.</span><br/><span style="color: #ff6b6b; font-size: 20px; font-weight: 700">For device safety, the manager installed through AstroBox only loads modules from the official AstroBox Community source.</span>j�
-zh-HantCanopus 模組管理器�為 Canopus 模組打造的手環端管理器與注入器。<br/><span style="color: #ff6b6b; font-size: 26px; font-weight: 700">安裝前請先閱讀[安裝指南](https://abox.run/docs/usage/canopus/install)，確認支援的裝置及韌體版本。更新韌體後，在管理器推出相容版本之前，所有 Canopus 功能都可能無法使用。每次裝置重新啟動後，請切換到這個錶面，點選 Run 重新啟用 Canopus。</span><br/><span style="color: #ff6b6b; font-size: 20px; font-weight: 700">為維護裝置安全，從 AstroBox 安裝的 Canopus 管理器只能載入 AstroBox 官方社群來源的模組。</span>*media/zh-Hant/cover.png2
-media/zh-Hant/cover.pngp�
+force_paidp�
 979820261301赤狐冒险	watchface"cahkcs*FoxLeap2724fd71:media/icon.pngBmedia/3-2.pngJ横版跳跃J动作冒险J跑酷J闯关J像素J平台跳跃J休闲J收集J皮肤RxiaomiZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
 force_paidp�
 979802608530『笺』系列表盘	watchface"	Hanane571*astrobox-resource-97980260853024918088:media/1000137199.webpBmedia/1000137200.webpJ	二次元J	多样式J潮流J创新RxiaomiZxmrw5Zxmrw6b
 force_paidp�
 979868498959	寻路者	watchface"t1t218*xunluzhe2e264708:media/分组 40.pngBmedia/容器 117.pngJ数据多功能J	多样式J	多配色RxiaomiZxmb10pb
-force_paidp�
-	astrolink	AstroLinkcanopus"leset0ng*astrolink-release28720438:*media/0A02A05BCA1B8199E5629149A50F2CAF.pngB*media/4D26F567DBBD924655171AC974607B0F.pngJcanopusJ联机J模块J连接RxiaomiZxmb11Zxmb11nfcZxmb10pp�
+force_paidp�
+	astrolink	AstroLinkcanopus"leset0ng*astrolink-release2fc124b6:*media/0A02A05BCA1B8199E5629149A50F2CAF.pngB*media/4D26F567DBBD924655171AC974607B0F.pngJcanopusJ联机J模块J连接RxiaomiZxmb11Zxmb11nfcZxmb10pZxmb10Zxmb10nfcZxmb9pp�
 979862787280小黑醒醒	watchface"mechanic42d-alt*astrobox-resource-97986278728029881405:media/penguin-icon-final.webpBmedia/penguin-cover-final.jpgJ小黑醒醒J互动表盘J宠物RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp�
 979880647998数字跑步机	watchface"mechanic42d-alt*astrobox-resource-9798806479982e7d891c:media/treadmill-icon.webpBmedia/treadmill-cover.jpgJ数字跑步机J互动表盘J	跑步机RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
@@ -1772,9 +1855,7 @@ force_paidp�
 Ангар	quick_app"Alex-De-Vep*&astrobox-resource-game.alex.doomhangar2e852bac:icon.pngB	cover.pngJигрыJ
 шутерJаркадаRxiaomiZxmb10p�
 979842547891	那面墙	watchface"yepan2695-web*that-wall-watchface251dfdc4:media/That-Wall-Icon.webpB$media/That-Wall-AOD-Smooth-Edge.webpJ瓷砖J手写便签J撞色RxiaomiZxmb11nfcZxmb11Zxmb10nfcZxmb10p�
-979815654766	字长了	watchface"yepan2695-web*allo-bauhaus-watchface227f8e55:media/Hourform-Smooth-Icon.webpB-media/Hourform-AstroBox-Three-Colours-AOD.pngJ字体设计J极简J	多配色RxiaomiZxmb11nfcZxmb11Zxmb10Zxmb10nfcp�
-com.wristfeed.band腕读	quick_app"
-Wildchiken*WristFeed_AstroBox_Release2c0a6420:media/icon.pngBmedia/cover.pngJ阅读JRSSJ订阅J新闻J离线J免费RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmrw5Zxmrw6p�
+979815654766	字长了	watchface"yepan2695-web*allo-bauhaus-watchface227f8e55:media/Hourform-Smooth-Icon.webpB-media/Hourform-AstroBox-Three-Colours-AOD.pngJ字体设计J极简J	多配色RxiaomiZxmb11nfcZxmb11Zxmb10Zxmb10nfcp�
 979813281219Deck 01	watchface"yepan2695-web*deck-01-watchface2f95ccd2:media/Deck-01-Skate-Icon.webpBmedia/Deck-01-Skate-Cover.webpJ复古J滑板J机械RxiaomiZxmb11nfcZxmb11Zxmb10Zxmb10nfcb
 force_paidp�
 com.ydnac.watch.run熊大快跑	quick_app"	sharpice6*%astrobox-resource-com-ydnac-watch-run2452f0c5:media/logo.pngBmedia/xd.pngJ熊大快跑J	熊出没J跑酷RxiaomiZxmrw5Zxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
@@ -1863,9 +1944,7 @@ force_paidp�
 force_paidp�
 979874411702NIXIE TUBE PRO	watchface"	DevonStee*astrobox-resource-97987441170225281009:media/01-图标.pngBmedia/02-封面.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J	辉光管JNIXIEJ
 NIXIE TUBEJ复古J橙色J	大数字JAODJ小米手环10ProJ小米手环9ProJREDMI Watch 6J红米手表6JREDMI Watch 5J红米手表5RxiaomiZxmb9pZxmb10pZxmrw6Zxmrw5b
-force_paidp�
-com.wristnote.band腕记	quick_app"
-Wildchiken*WristNote_AstroBox_Release2c2eb165:media/icon.pngBmedia/cover.pngJ实用工具J	记事本J	备忘录J笔记J	输入法RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmrw5Zxmrw6Zxmws5p�
+force_paidp�
 979865726308地铁跑酷	watchface"	sharpice6*astrobox-resource-97986572630823995ec8:media/logo.pngBmedia/dt.pngJ地铁跑酷J跑酷J刺激RxiaomiZxmb10Zxmb11Zxmb9pZxmb9Zxmb10pZxmrw6b
 force_paidp�
 com.pengminglang.ovalracing像素环线	quick_app"mechanic42d-alt*-astrobox-resource-com-pengminglang-ovalracing2f68fbaa:!media/像素环线-Box图标.webpB"media/像素环线-3比2头图.jpgJ像素环线J赛车游戏J像素街机RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
@@ -1874,8 +1953,27 @@ force_paidp�
 腕上 SU7	watchface"mechanic42d-alt*astrobox-resource-97989791926829583fdc:media/腕上SU7-Box图标.webpB,media/腕上SU7-三屏等大-3比2头图.jpgJ	腕上SU7J互动表盘J汽车模型RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp�
 icu.ccicc.jslabJSLab社区版	quick_app"cciccicu*JSLab_AstroBox_Release2dc1efd8:logo.pngBmedia/jslab-cover.jpgJJSJ工具J游戏J脚本J引擎RxiaomiZxmb9pZxmb10pZxmrw5Z
-xmrw5xringZxmrw6p�
-979894777520X 光手腕 WRIST ANATOMY	watchface"	DevonStee*astrobox-resource-97989477752026c57794:media/01-icon.pngBmedia/02-cover.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好JX光J解剖J骨骼J血管J心率J动画JAODJ小米手环表盘J小米手环9ProJ小米手环10ProJREDMI Watch 6J红米手表6JREDMI Watch 5J红米手表5RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pZxmrw6Zxmrw5p�
+xmrw5xringZxmrw6p�	
+979894777520X 光手腕 WRIST ANATOMY	watchface"	DevonStee*astrobox-resource-97989477752025f66b6d:media/01-icon.pngBmedia/02-cover.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好JX光J解剖J骨骼J血管J心率J动画JAODJ小米手环表盘J小米手环9ProJ小米手环10ProJREDMI Watch 6J红米手表6JREDMI Watch 5J红米手表5RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pZxmrw6Zxmrw5j�
+enX WRIST ANATOMY�## Notes
+
+An attempt to simulate the bones under the band area as if lit by an X-ray. The arteries are the hours and the veins are the minutes
+
+It's all a joke though; blood vessels aren't actually laid out like this
+
+You can watch the flow speed in the vessels; it follows the battery level. A face that's purely for fun
+
+## This update
+- Added Xiaomi Smart Band 9 Pro / 10 Pro, REDMI Watch 6
+- Added REDMI Watch 5: static version, without the screen-on perfusion, heartbeat pulse or flow
+
+## Supported devices
+- Xiaomi Smart Band 10 / 11 (incl. NFC)
+- Xiaomi Smart Band 9 Pro / 10 Pro
+- REDMI Watch 6
+- REDMI Watch 5 (static version)
+
+The animated effects are on Xiaohongshu (RedNote); follow me **@叫我Brin就好**p�
 com.xiaochong.campus小宠校园	quick_app"myyouhh*&astrobox-resource-com-xiaochong-campus2481d604:media/logo.pngBmedia/bu.pngJ养成J宠物J	小游戏J	史莱姆J动画J像素JQ版J萌宠J萌J可爱J街机J抽卡J	回合制J战斗J种田J种植J农场J模拟经营J单机J休闲J治愈J互动J装备J装扮J养殖J小鸡J饲养J家禽RxiaomiZxmb9pZxmb10pb
 force_paidp�
 com.taskschd.dfwatch三角洲行动	quick_app"taskschd1145*&astrobox-resource-com-taskschd-dfwatch2d67dae9:media/logo.pngBmedia/IMG_259758_1200x800.jpgJ	搜打撤J战术设计J据点争夺J	三角洲J枪战RxiaomiZxmrw5Zxmrw6Z
@@ -1931,9 +2029,7 @@ xmrw5xringZxmrw6Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9b
 force_paidp�
 9798362716213D台球	watchface"	sharpice6*astrobox-resource-9798362716212a6d53c1:media/tq.pngBmedia/tq.webpJ台球J3DJ联机RxiaomiZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
 force_paidp�
-979820261177soahc应用锁	watchface"SYMX514*astrobox-resource-9798202611772e2718a7:media/1000033482.webpBmedia/1000033586.webpJ	应用锁JsoahcJsoahc应用锁J锁J应用RxiaomiZxmb10pp�
-com.jump.tfdc	跳一跳	quick_app"0233-wu*astrobox-resource-com-jump-tfdc2eb405e7:media/logo.pngBmedia/页面 1.pngJ游戏J	跳一跳J免费RxiaomiZxmrw5Z
-xmrw5xringZxmrw6Zxmb10nfcZxmb10Zxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
+979820261177soahc应用锁	watchface"SYMX514*astrobox-resource-9798202611772e2718a7:media/1000033482.webpBmedia/1000033586.webpJ	应用锁JsoahcJsoahc应用锁J锁J应用RxiaomiZxmb10pp�
 club.geekpie.techpieTechPie	quick_app"steven42121*techpie_wear210b8329:media/techpie-p-dark-1024.webpB,media/techpie-astrobox-cover-v2-1200x800.pngJ学习JtechpieJskdJ校园J课表J	离线码J作业RxiaomiZxmb10Zxmb9Zxmb11Zxmb11nfcZxmb10nfcZxmb10pZxmb9pZxmws441Zxmws4Zxmws5p�
 com.18sxb.donareDONARE	quick_app"18shixianbei* astrobox-resource-com-dsh-donare23f19c30:media/1796551234118.pngBmedia/1796572750643.webpJgalgameJ游戏J移植RxiaomiZxmb10pZxmb9pp�
 979821740701日蚀 · ECLIPSE	watchface"infatuation326*astrobox-resource-979821740701219c2d10:media/icon_eclipse_512.webpB"media/cover_eclipse_2400x1600.webpJ日蚀J极简J动态RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
@@ -1961,4 +2057,28 @@ xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5Zxmrw5b
 force_paidp�
- com.xiaozhukeqi.basketballmaster篮球高手	quick_app"huangchengkeqi-spec*+astrobox-resource-com-vela-basketballmaster29493845:media/logo_icon_round_192.pngBmedia/9881.webpJ游戏J竞技J热血J即时J篮球J运动RxiaomiZxmb10pp
+ com.xiaozhukeqi.basketballmaster篮球高手	quick_app"huangchengkeqi-spec*+astrobox-resource-com-vela-basketballmaster29493845:media/logo_icon_round_192.pngBmedia/9881.webpJ游戏J竞技J热血J即时J篮球J运动RxiaomiZxmb10pp�
+com.jump.tfdc	跳一跳	quick_app"0233-wu*astrobox-resource-com-jump-tfdc211bb156:media/logo.pngBmedia/页面 1.pngJ游戏J	跳一跳J免费RxiaomiZxmrw5Z
+xmrw5xringZxmrw6Zxmb10nfcZxmb10Zxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
+com.tfdc.aircraft飞机大战	quick_app"0233-wu*#astrobox-resource-com-aircraft-tfdc29ad9b6e:media/hero_WH_100x100px.jpgBmedia/页面 1 (1).pngJ游戏J操作J休闲RxiaomiZxmrw5Z
+xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
+com.aerostudio.exit8
+8号出口	quick_app"infatuation326*-astrobox-resource-com-application-watch-exit82f7c09b2:media/icon_1x1 (1).webpBmedia/cover_3x2_compressed.webpJ
+8号出口J伪3DJ心理悬疑J探索解谜RxiaomiZxmb10pZxmb9pZxmrw5Z
+xmrw5xringZxmrw6b
+force_paidp�
+com.keal.fruitmatch水果消消乐	quick_app"Weal445*shuiguo2f73f660:media/14668.pngBmedia/14614.jpgJ	消消乐J休闲小游戏J闯关RxiaomiZxmrw5Z
+xmrw5xringZxmrw6Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9b
+force_paidp�
+canopus_managerCanopus 模块管理器	watchface"Searchstars* Canopus-Manager-AstroBox-Release2c2274e3:icon.pngB	cover.pngJCanopusJ	管理器JManagerRxiaomiZxmb9pZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcj�
+enCanopus Module Manager�The on-device module manager and injector for Canopus.<br/><span style="color: #ff6b6b; font-size: 26px; font-weight: 700">Read the [installation guide](https://abox.run/docs/usage/canopus/install) before installing to check whether your device and firmware version are supported. Updating your firmware can make all Canopus features unavailable until the manager is updated. After each device restart, switch to this watch face and tap Run to activate Canopus again.</span><br/><span style="color: #ff6b6b; font-size: 20px; font-weight: 700">For device safety, the manager installed through AstroBox only loads modules from the official AstroBox Community source.</span>j�
+zh-HantCanopus 模組管理器�為 Canopus 模組打造的手環端管理器與注入器。<br/><span style="color: #ff6b6b; font-size: 26px; font-weight: 700">安裝前請先閱讀[安裝指南](https://abox.run/docs/usage/canopus/install)，確認支援的裝置及韌體版本。更新韌體後，在管理器推出相容版本之前，所有 Canopus 功能都可能無法使用。每次裝置重新啟動後，請切換到這個錶面，點選 Run 重新啟用 Canopus。</span><br/><span style="color: #ff6b6b; font-size: 20px; font-weight: 700">為維護裝置安全，從 AstroBox 安裝的 Canopus 管理器只能載入 AstroBox 官方社群來源的模組。</span>*media/zh-Hant/cover.png2
+media/zh-Hant/cover.pngp�
+com.wristnote.band腕记	quick_app"
+Wildchiken*WristNote_AstroBox_Release2296b708:media/icon.pngBmedia/cover.pngJ实用工具J	记事本J	备忘录J笔记J	输入法RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmrw5Zxmrw6Zxmws5p�
+com.wristfeed.band腕读	quick_app"
+Wildchiken*WristFeed_AstroBox_Release2bab8fb8:media/icon.pngBmedia/cover.pngJ阅读JRSSJ订阅J新闻J离线J免费RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmrw5Zxmrw6p�
+com.nailong.wallet	票灵阁	quick_app"Alittlejelly*
+piaolingge26d1a991:media/画板 6.pngBmedia/画板 1.pngJ票券J收据J票务J卡包J卡券RxiaomiZxmrw5Z
+xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
+force_paidp
